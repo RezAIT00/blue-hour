@@ -1,6 +1,6 @@
 # BLUE HOUR
 
-An original one-button jetpack game for the web browser, set on a street modelled on Greene Street in SoHo, New York, a few minutes after rain.
+An original one-button jetpack game for the web browser, set on a street modelled on Greene Street in SoHo, New York, shortly after rain.
 
 **Play: https://rezait00.github.io/blue-hour/**
 
