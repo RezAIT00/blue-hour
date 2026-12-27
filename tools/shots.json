@@ -1,0 +1,13 @@
+[
+  { "name": "chase", "space": "courier", "position": [-4.6, 1.2, -5.2], "target": [0.6, 0.6, 9], "focalLengthMm": 28, "time": 4 },
+  { "name": "profile", "space": "courier", "position": [-4.2, 1.1, 0.4], "target": [0, 1.0, 0.4], "focalLengthMm": 45, "time": 4 },
+  { "name": "close", "space": "courier", "position": [-1.5, 1.3, 1.1], "target": [0, 1.15, 0], "focalLengthMm": 50, "time": 4 },
+  { "name": "back", "space": "courier", "position": [0.8, 1.5, -2.0], "target": [0, 1.2, 0], "focalLengthMm": 50, "time": 4 },
+  { "name": "running", "space": "courier", "position": [-1.7, 1.15, 2.6], "target": [0.1, 1.0, -0.4], "focalLengthMm": 32, "time": 4, "altitude": 0, "mode": "run" },
+  { "name": "street", "space": "block", "block": "canalGrand", "at": 12, "position": [0.8, 1.65, 0], "target": [0.2, 3.4, 40], "focalLengthMm": 28, "time": 0.5, "empty": true },
+  { "name": "wet", "space": "block", "block": "canalGrand", "at": 30, "position": [-1.5, 0.45, 0], "target": [1.6, 1.0, 14], "focalLengthMm": 35, "time": 0.5, "empty": true },
+  { "name": "facade", "space": "block", "block": "canalGrand", "at": 40, "position": [-3.8, 1.7, 0], "target": [8, 5.5, 3], "focalLengthMm": 24, "time": 0.5, "empty": true },
+  { "name": "pavement", "space": "block", "block": "canalGrand", "at": 48, "position": [6.3, 1.6, 0], "target": [6.8, 1.5, 12], "focalLengthMm": 32, "time": 0.5, "empty": true },
+  { "name": "above", "space": "block", "block": "canalGrand", "at": 20, "position": [0, 13, 0], "target": [0, 5, 50], "focalLengthMm": 26, "time": 0.5, "empty": true },
+  { "name": "crossing", "space": "block", "block": "canalGrand", "at": 95, "position": [-2, 2.2, 0], "target": [2, 3, 45], "focalLengthMm": 28, "time": 0.5, "empty": true }
+]

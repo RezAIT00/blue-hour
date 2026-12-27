@@ -1,0 +1,17 @@
+{
+  "contract": "BLUE HOUR sections 4, 8 and D3, D10. Fixed 2026-12-26 before the first S5 run.",
+  "size": [1920, 1080],
+  "windows": [[1920, 1080], [1366, 768], [390, 844]],
+  "backends": ["webgpu", "webgl2"],
+  "high": { "gpuP95": 8, "cpuP95": 6, "over16_7": 0.005, "over33": 0, "draws": 500, "textureMB": 1200, "triangles": 3000000 },
+  "ultra": { "gpuP95": 13, "cpuP95": 8, "over16_7": 0.02, "over33": 2, "draws": 900, "textureMB": 2200, "triangles": 5400000 },
+  "medium": { "gpuP95": 4 },
+  "low": { "gpuP95": 2 },
+  "runs": 3, "playSeconds": 180, "ignoreFirstSecondsFor33": 5, "comparisonMinutes": 15,
+  "uploadMB": 1, "lateShaders": 0, "firstMB": 60, "fileMB": 50, "siteMB": 400,
+  "gpuSharesMs": { "streetObjectsMachines": 3, "reflections": 2, "courier": 0.7, "airAndWater": 1.2, "lensAndRest": 1.1 },
+  "texelsPerMetre": 1000, "heroTexelsPerMetre": 2000,
+  "match": 3, "hero": 12, "heroDistanceM": 0.4, "stops": 24,
+  "hits": 500, "penetrationCm": 3, "courierStills": 8, "slowFilms": 4, "slideCm": 3,
+  "streets": 1000, "metres": 3000, "warningSeconds": 0.9, "botMinutes": 20, "soundSyncMs": 20
+}

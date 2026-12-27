@@ -1,0 +1,9 @@
+[
+  { "name": "g28front", "space": "block", "block": "canalGrand", "at": 98.7, "position": [-6.6, 1.65, 0], "target": [7.6, 6.6, 0], "focalLengthMm": 22, "time": 0.5, "empty": true },
+  { "name": "g28columns", "space": "block", "block": "canalGrand", "at": 93, "position": [3.4, 7.6, 0], "target": [7.9, 8.2, 6.2], "focalLengthMm": 40, "time": 0.5, "empty": true },
+  { "name": "g28shop", "space": "block", "block": "canalGrand", "at": 90, "position": [4.4, 1.75, 0], "target": [7.6, 2.6, 7], "focalLengthMm": 30, "time": 0.5, "empty": true },
+  { "name": "g28capital", "space": "block", "block": "canalGrand", "at": 99.6, "position": [6.1, 8.9, 0], "target": [7.6, 9.4, 1.4], "focalLengthMm": 50, "time": 0.5, "empty": true },
+  { "name": "g28up", "space": "block", "block": "canalGrand", "at": 118, "position": [-3.6, 9.5, 0], "target": [7.6, 13.5, -19], "focalLengthMm": 30, "time": 0.5, "empty": true },
+  { "name": "north0", "space": "block", "block": "canalGrand", "at": 2, "position": [0.6, 1.65, 0], "target": [0.2, 3.6, 40], "focalLengthMm": 26, "time": 0.5, "empty": true },
+  { "name": "grandwest", "space": "block", "block": "canalGrand", "at": 134, "position": [3.4, 1.7, 0], "target": [-8, 3.4, 18], "focalLengthMm": 24, "time": 0.5, "empty": true }
+]

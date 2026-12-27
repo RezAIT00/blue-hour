@@ -1,0 +1,29 @@
+{
+  "name": "bluehour",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "BLUE HOUR, an original one-button jetpack game for the web browser",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "what": "node src/core/tools/what.mjs",
+    "play": "node src/core/tools/play.mjs"
+  },
+  "dependencies": {
+    "meshoptimizer": "1.3.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.5.1",
+    "@types/three": "0.188.0",
+    "ktx2-encoder": "0.6.0",
+    "playwright": "1.66.1",
+    "sharp": "0.35.6",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

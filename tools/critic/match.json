@@ -1,0 +1,71 @@
+[
+  {
+    "name": "north",
+    "space": "block",
+    "block": "canalGrand",
+    "at": 5.663027,
+    "position": [
+      1.29172,
+      1.476939,
+      0
+    ],
+    "target": [
+      1.2168024,
+      2.4219885,
+      9.954962
+    ],
+    "rollDegrees": 0.9366719,
+    "shiftY": -0.740740741,
+    "focalLengthMm": 163.3375193,
+    "time": 1.5,
+    "empty": true,
+    "night": 0,
+    "rain": 0
+  },
+  {
+    "name": "iron",
+    "space": "block",
+    "block": "canalGrand",
+    "at": 158.38,
+    "position": [
+      -7.496546,
+      1.433253,
+      0
+    ],
+    "target": [
+      -3.1397088,
+      4.3387299,
+      -8.5191649
+    ],
+    "rollDegrees": -6.0011138,
+    "shiftY": 0.0,
+    "focalLengthMm": 48.1626871,
+    "time": 1.5,
+    "empty": true,
+    "night": 0,
+    "rain": 0
+  },
+  {
+    "name": "wet",
+    "space": "block",
+    "block": "canalGrand",
+    "at": 142.76969,
+    "position": [
+      6.312255,
+      1.683993,
+      0
+    ],
+    "target": [
+      4.2400587,
+      2.1078285,
+      -9.7737591
+    ],
+    "rollDegrees": 0.4254773,
+    "shiftY": -0.453703704,
+    "focalLengthMm": 61.3185111,
+    "time": 1.5,
+    "empty": true,
+    "night": 0,
+    "rain": 0
+  }
+]

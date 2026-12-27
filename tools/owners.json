@@ -1,0 +1,15 @@
+{
+  "shared": ["docs/ASSETS.csv"],
+  "owners": {
+    "O1": { "port": 5301, "paths": ["src/core/", "src/contracts/", "src/main.ts", "index.html", "vite.config.mjs", "tsconfig.json", "package.json", "package-lock.json", ".npmrc", ".gitignore", ".gitattributes", "public/core/", "docs/HOWTO.md", "docs/board/TEAM.md", "docs/board/O1.md", "docs/board/G1.md", "docs/board/G2.md", "docs/board/G3.md", "docs/board/G4.md", "docs/progress/", "tools/", "play.cmd", "CREDITS.md"] },
+    "O2": { "port": 5302, "paths": ["src/render/", "src/materials/", "art/light/", "public/light/", "art/materials/", "public/materials/"] },
+    "O3": { "port": 5303, "paths": ["src/world/street/", "art/street/", "public/street/"] },
+    "O4": { "port": 5304, "paths": ["src/courier/", "art/courier/", "public/courier/", "src/people/", "art/people/", "public/people/"] },
+    "O5": { "port": 5305, "paths": ["src/game/", "src/camera/", "src/ui/", "public/ui/", "art/ui/"] },
+    "S1": { "port": 5306, "paths": ["src/audio/", "art/audio/", "public/audio/"] },
+    "S2": { "port": 5307, "paths": ["src/world/objects/", "art/objects/", "public/objects/"] },
+    "S3": { "port": 5308, "paths": ["src/world/machines/", "art/machines/", "public/machines/"] },
+    "S4": { "port": 5309, "paths": ["src/fx/", "public/fx/", "art/fx/"] },
+    "S5": { "port": 5310, "paths": ["tests/", "tools/critic/", "out/critic/"] }
+  }
+}

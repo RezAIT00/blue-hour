@@ -1,0 +1,150 @@
+{
+  "standpipe": [
+    {"kind":"box","part":0,"a":[0,0.438,0],"b":[0.192,0.166,0.01],"radius":0,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.1,0.483,0.04],"b":[-0.1,0.483,0.078],"radius":0.053,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0.1,0.483,0.04],"b":[0.1,0.483,0.078],"radius":0.053,"surface":"castIron"}
+  ],
+  "hydrant": [
+    {"kind":"capsule","part":0,"a":[0,0.091,0],"b":[0,0.669,0],"radius":0.093,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,0.605,0],"b":[0,0.651,0],"radius":0.111,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,0.744,0],"b":[0,0.814,0],"radius":0.021,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.049,0.477,0.044],"b":[-0.119,0.477,0.107],"radius":0.063,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[-0.153,0.477,0.138],"b":[-0.188,0.477,0.17],"radius":0.017,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0.05,0.477,0.056],"b":[0.116,0.477,0.129],"radius":0.038,"surface":"castIron"}
+  ],
+  "crook": [
+    {"kind":"capsule","part":0,"a":[0,0.215,0],"b":[0,0.231,0],"radius":0.246,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,0.345,0],"b":[0,1.033,0],"radius":0.176,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,1.038,0],"b":[0,1.078,0],"radius":0.203,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,1.088,0],"b":[0,1.37,0],"radius":0.113,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,1.365,0],"b":[0,3.855,0],"radius":0.08,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,3.855,0],"b":[0,7.463,0],"radius":0.061,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,5.786,0],"b":[0,5.884,0],"radius":0.122,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,7.458,0],"b":[0,7.774,0.18],"radius":0.062,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,7.754,0.164],"b":[0,7.754,0.586],"radius":0.098,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,7.774,0.57],"b":[0,7.465,0.7366],"radius":0.062,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,7.464,0.7366],"b":[0,6.817,0.7366],"radius":0.045,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[0,7.3,0.317],"b":[0,7.59,0.421],"radius":0.152,"surface":"castIron"},
+    {"kind":"capsule","part":0,"a":[0,6.615,0.7366],"b":[0,6.79,0.7366],"radius":0.165,"surface":"castIron"}
+  ],
+  "oranges": [
+    {"kind":"box","part":0,"a":[0,0.141,0],"b":[0.27,0.141,0.19],"radius":0,"surface":"timber"}
+  ],
+  "empties": [
+    {"kind":"box","part":0,"a":[0.011,0.241,0],"b":[0.277,0.241,0.19],"radius":0,"surface":"timber"}
+  ],
+  "board": [
+    {"kind":"box","part":0,"a":[0,0.651,-0.132],"b":[0.295,0.426,0.019],"radius":0,"surface":"timber","turn":[0.14201821598407524,0,0,0.9898640443660435]},
+    {"kind":"capsule","part":0,"a":[-0.271,0.023,-0.315],"b":[-0.271,0.277,-0.241],"radius":0.024,"surface":"timber"},
+    {"kind":"capsule","part":0,"a":[0.271,0.023,-0.315],"b":[0.271,0.277,-0.241],"radius":0.024,"surface":"timber"},
+    {"kind":"box","part":0,"a":[0,0.651,0.132],"b":[0.295,0.426,0.019],"radius":0,"surface":"timber","turn":[-0.14201821598407524,0,0,0.9898640443660435]},
+    {"kind":"capsule","part":0,"a":[-0.271,0.023,0.315],"b":[-0.271,0.277,0.241],"radius":0.024,"surface":"timber"},
+    {"kind":"capsule","part":0,"a":[0.271,0.023,0.315],"b":[0.271,0.277,0.241],"radius":0.024,"surface":"timber"}
+  ],
+  "hawser": [
+    {"kind":"box","part":0,"a":[0,0.017,-0.171],"b":[0.162,0.016,0.049],"radius":0,"surface":"cloth"},
+    {"kind":"box","part":0,"a":[-0.204,0.016,0],"b":[0.062,0.015,0.128],"radius":0,"surface":"cloth"},
+    {"kind":"box","part":0,"a":[0,0.017,0.171],"b":[0.162,0.016,0.049],"radius":0,"surface":"cloth"},
+    {"kind":"box","part":0,"a":[0.204,0.016,0],"b":[0.062,0.015,0.128],"radius":0,"surface":"cloth"},
+    {"kind":"capsule","part":0,"a":[0.215,0.017,0.146],"b":[0.485,0.014,0.16],"radius":0.014,"surface":"cloth"}
+  ],
+  "cart": [
+    {"kind":"box","part":0,"a":[0,0.593,0],"b":[0.713,0.346,0.371],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[-0.475,1.156,0],"b":[0.203,0.198,0.33],"radius":0,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.075,0.927,-0.362],"b":[-0.137,2.504,-0.317],"radius":0.02,"surface":"steel"},
+    {"kind":"box","part":0,"a":[-0.114,2.005,-0.332],"b":[0.943,0.206,0.924],"radius":0,"surface":"cloth"},
+    {"kind":"capsule","part":0,"a":[-0.353,0.194,-0.414],"b":[-0.353,0.194,0.414],"radius":0.188,"surface":"rubber"}
+  ],
+  "bicycle": [
+    {"kind":"box","part":0,"a":[0,0.529,0],"b":[0.55,0.246,0.094],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0.396,0.947,0],"b":[0.041,0.049,0.272],"radius":0,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.52,0.342,-0.003],"b":[-0.52,0.346,0.003],"radius":0.341,"surface":"rubber"},
+    {"kind":"capsule","part":0,"a":[0.52,0.342,-0.003],"b":[0.52,0.346,0.003],"radius":0.341,"surface":"rubber"}
+  ],
+  "litter": [
+    {"kind":"capsule","part":0,"a":[0,0.265,0],"b":[0,0.595,0],"radius":0.266,"surface":"steel"}
+  ],
+  "sacks": [
+    {"kind":"capsule","part":0,"a":[-0.193,0.19,0],"b":[-0.154,0.301,0],"radius":0.192,"surface":"rubber"},
+    {"kind":"capsule","part":0,"a":[0.181,0.159,0.055],"b":[0.156,0.228,0.055],"radius":0.155,"surface":"rubber"}
+  ],
+  "cardboard": [
+    {"kind":"box","part":0,"a":[-0.028,0.073,0],"b":[0.397,0.073,0.272],"radius":0,"surface":"cardboard"},
+    {"kind":"box","part":0,"a":[-0.016,0.248,0.024],"b":[0.208,0.104,0.148],"radius":0,"surface":"cardboard"}
+  ],
+  "tree": [
+    {"kind":"capsule","part":0,"a":[0,0.096,0],"b":[0,2.15,0],"radius":0.091,"surface":"timber"},
+    {"kind":"capsule","part":0,"a":[0,2.15,0],"b":[0.11,3.85,0.068],"radius":0.055,"surface":"timber"}
+  ],
+  "planter": [
+    {"kind":"capsule","part":0,"a":[0,0.215,0],"b":[0,0.327,0],"radius":0.231,"surface":"ironPlate"}
+  ],
+  "bicycleBlue": [
+    {"kind":"box","part":0,"a":[0,0.529,0],"b":[0.55,0.246,0.094],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0.396,0.947,0],"b":[0.041,0.049,0.272],"radius":0,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.52,0.342,-0.003],"b":[-0.52,0.346,0.003],"radius":0.341,"surface":"rubber"},
+    {"kind":"capsule","part":0,"a":[0.52,0.342,-0.003],"b":[0.52,0.346,0.003],"radius":0.341,"surface":"rubber"}
+  ],
+  "vault": [
+    {"kind":"box","part":0,"a":[0,0.009,0],"b":[0.637,0.01,0.317],"radius":0,"surface":"vaultGlass"}
+  ],
+  "vaultWest": [
+    {"kind":"box","part":0,"a":[0,0.01,0],"b":[0.758,0.012,0.377],"radius":0,"surface":"vaultGlass"}
+  ],
+  "postbox": [
+    {"kind":"box","part":0,"a":[0,0.407,0],"b":[0.372,0.414,0.305],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0,0.933,0],"b":[0.361,0.126,0.176],"radius":0,"surface":"steel"},
+    {"kind":"capsule","part":0,"a":[-0.09,0.813,0],"b":[0.09,0.813,0],"radius":0.29,"surface":"steel"},
+    {"kind":"box","part":0,"a":[-0.388,0.908,0],"b":[0.035,0.023,0.098],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0.388,0.908,0],"b":[0.035,0.023,0.098],"radius":0,"surface":"steel"}
+  ],
+  "newsbox": [
+    {"kind":"box","part":0,"a":[0,0.484,0],"b":[0.213,0.482,0.216],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[-0.079,1.05,0.086],"b":[0.102,0.085,0.107],"radius":0,"surface":"steel"}
+  ],
+  "parking": [
+    {"kind":"box","part":0,"a":[0,1.451,0],"b":[0.039,1.454,0.016],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0,2.5,0.025],"b":[0.15,0.36,0.009],"radius":0,"surface":"steel"}
+  ],
+  "parkingShort": [
+    {"kind":"box","part":0,"a":[0,1.272,0],"b":[0.039,1.285,0.016],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0,2.312,0.025],"b":[0.1525,0.209,0.009],"radius":0,"surface":"steel"}
+  ],
+  "cone": [
+    {"kind":"box","part":0,"a":[0,0.025,0],"b":[0.184,0.024,0.184],"radius":0,"surface":"rubber"},
+    {"kind":"capsule","part":0,"a":[0,0.128,0],"b":[0,0.258,0],"radius":0.114,"surface":"rubber"},
+    {"kind":"capsule","part":0,"a":[0,0.296,0],"b":[0,0.665,0],"radius":0.054,"surface":"rubber"}
+  ],
+  "evening": [
+    {"kind":"box","part":0,"a":[0,0.484,0],"b":[0.213,0.482,0.216],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[-0.079,1.05,0.086],"b":[0.102,0.085,0.107],"radius":0,"surface":"steel"}
+  ],
+  "trolley": [
+    {"kind":"box","part":0,"a":[0,0.586,-0.012],"b":[0.185,0.578,0.037],"radius":0,"surface":"steel"},
+    {"kind":"box","part":0,"a":[0,0.12,-0.146],"b":[0.258,0.12,0.112],"radius":0,"surface":"rubber"}
+  ],
+  "dairy": [
+    {"kind":"box","part":0,"a":[0,0.273,0],"b":[0.166,0.273,0.166],"radius":0,"surface":"rubber"}
+  ],
+  "broom": [
+    {"kind":"capsule","part":0,"a":[0,0.11,0],"b":[-0.407,1.414,0],"radius":0.013,"surface":"timber"}
+  ],
+  "serviceBox": [
+    {"kind":"box","part":0,"a":[0.026,1.166,0.102],"b":[0.175,0.247,0.103],"radius":0,"surface":"steel"}
+  ],
+  "handles": [
+    {"kind":"box","part":0,"a":[0,1.07,-0.47],"b":[0.097,0.224,0.041],"radius":0,"surface":"steel"}
+  ],
+  "doormat": [
+    {"kind":"box","part":0,"a":[0,0.008,0],"b":[0.399,0.008,0.2],"radius":0,"surface":"rubber"}
+  ],
+  "sill": [
+    {"kind":"box","part":0,"a":[0,0.092,0],"b":[0.264,0.092,0.098],"radius":0,"surface":"timber"}
+  ],
+  "leaves": [
+    {"kind":"box","part":0,"a":[0,0.0015,0],"b":[0.051,0.0015,0.027],"radius":0,"surface":"cloth"}
+  ],
+  "gutter": [
+    {"kind":"box","part":0,"a":[0.291,0.005,0.068],"b":[0.045,0.005,0.045],"radius":0,"surface":"rubber"}
+  ]
+}

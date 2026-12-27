@@ -1,0 +1,12 @@
+[{"name":"flyLeft","cam":"flyLeft","seed":1,"inputs":"30:,150:B,4000:","at":1.1},
+{"name":"flyRight","cam":"flyRight","seed":1,"inputs":"30:,150:B,4000:","at":1.1},
+{"name":"behind","cam":"behind","seed":1,"inputs":"30:,150:B,4000:","at":1.1},
+{"name":"threeQuarter","cam":"threeQuarter","seed":1,"inputs":"30:,150:B,4000:","at":1.1},
+{"name":"fall","cam":"fallLeft","seed":1,"inputs":"30:,150:B,4000:","at":2.1},
+{"name":"runLeft","cam":"runLeft","seed":1,"inputs":"30:,150:B,4000:","at":4.5},
+{"name":"helmet","cam":"helmetNear","seed":1,"inputs":"30:,150:B,4000:","at":1.1},
+{"name":"sole","cam":"soleNear","seed":1,"inputs":"30:,150:B,4000:","at":4.5},
+{"name":"takeoffLeft","cam":"flyLeft","seed":1,"inputs":"30:,150:B,4000:","at":0.2,"frames":120,"scale":0.25,"fps":60},
+{"name":"takeoffRight","cam":"flyRight","seed":1,"inputs":"30:,150:B,4000:","at":0.2,"frames":120,"scale":0.25,"fps":60},
+{"name":"landLeft","cam":"landLeft","seed":1,"inputs":"30:,150:B,4000:","at":2.95,"frames":120,"scale":0.25,"fps":60},
+{"name":"landRight","cam":"landRight","seed":1,"inputs":"30:,150:B,4000:","at":2.95,"frames":120,"scale":0.25,"fps":60}]

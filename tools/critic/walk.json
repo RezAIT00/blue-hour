@@ -1,0 +1,4 @@
+[
+  {"name":"walk-east","space":"block","block":"canalGrand","at":98.6,"position":[-5.08,1.68,0],"target":[7.7,2.86,0.12],"focalLengthMm":23,"time":1.5,"empty":true,"rain":0},
+  {"name":"walk-west","space":"block","block":"canalGrand","at":97.8,"position":[5.12,1.68,0],"target":[-7.7,2.7,-0.4],"focalLengthMm":23,"time":1.5,"empty":true,"rain":0}
+]

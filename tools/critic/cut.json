@@ -1,0 +1,97 @@
+[
+  {
+    "id": "wake",
+    "seed": 1,
+    "block": "canalGrand",
+    "night": 0,
+    "rain": 0,
+    "from": 372,
+    "count": 330,
+    "lens": "skim",
+    "back": 403,
+    "advance": 2,
+    "lift": 0.72,
+    "tiltAt": 6.56,
+    "tiltTime": 0.21
+  },
+  {
+    "id": "downpour",
+    "seed": 1,
+    "block": "broomeSpring",
+    "night": 1,
+    "rain": 1,
+    "from": 42,
+    "count": 330,
+    "lens": "game"
+  },
+  {
+    "id": "climb",
+    "seed": 135,
+    "block": "canalGrand",
+    "night": 1,
+    "rain": 1,
+    "from": 960,
+    "count": 480,
+    "lens": "game",
+    "insert": {
+      "first": 1110,
+      "back": 1182,
+      "spec": {
+        "name": "nozzles",
+        "focalLengthMm": 32
+      }
+    }
+  },
+  {
+    "id": "spring",
+    "seed": 71,
+    "block": "broomeSpring",
+    "night": 2,
+    "rain": 0,
+    "from": 1368,
+    "count": 390,
+    "lens": "game",
+    "insert": {
+      "first": 1584,
+      "back": 1662,
+      "spec": {
+        "name": "pavement",
+        "focalLengthMm": 39,
+        "at": 258.7,
+        "side": -5.35
+      }
+    }
+  },
+  {
+    "id": "duck",
+    "seed": 21,
+    "block": "canalGrand",
+    "night": 0,
+    "rain": 0,
+    "from": 1218,
+    "count": 330,
+    "lens": "game",
+    "controls": "duck.txt",
+    "near": "gondola"
+  },
+  {
+    "id": "delivery",
+    "seed": 10,
+    "block": "broomeSpring",
+    "night": 0,
+    "rain": 0,
+    "from": 1050,
+    "count": 480,
+    "lens": "game",
+    "insert": {
+      "first": 1097,
+      "back": 1164,
+      "spec": {
+        "name": "parcel",
+        "focalLengthMm": 35,
+        "delivery": 31
+      }
+    },
+    "titleFrames": 90
+  }
+]
