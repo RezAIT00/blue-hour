@@ -1,0 +1,1 @@
+{let e=self;e.onmessage=({data:t})=>{let n=new OffscreenCanvas(t.width,t.height);n.getContext(`bitmaprenderer`).transferFromImageBitmap(t),n.convertToBlob({type:`image/png`}).then(t=>e.postMessage(t),t=>e.postMessage(String(t))).finally(()=>e.close())}}

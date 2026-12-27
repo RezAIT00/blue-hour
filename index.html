@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="description" content="A night courier, two jets, one button. Greene Street after the rain.">
+<title>BLUE HOUR</title>
+<link rel="icon" href="data:,">
+<style>html,body{color:#e9edf2;overscroll-behavior:none;background:#0c1420;height:100%;margin:0;font:16px/1.4 system-ui,sans-serif;overflow:hidden}#view{touch-action:none;outline:none;width:100%;height:100%;display:block;position:fixed;inset:0}#ui{pointer-events:none;position:fixed;inset:0}#boot{--edge:clamp(18px,3.6vw,64px);color:#f4ecdc;padding:max(var(--edge),env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right)) max(var(--edge),env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left));background:#0c1420;flex-direction:column;justify-content:space-between;font-family:Segoe UI,Helvetica Neue,Roboto,Arial,sans-serif;font-size:clamp(18px,2.45vmin,27px);line-height:1.35;transition:opacity .7s;display:flex;position:fixed;inset:0;overflow:hidden}#boot[hidden]{display:none}#boot.gone{opacity:0;pointer-events:none}#boot:before{content:"";background:var(--look) center/cover;filter:blur(min(1.2vw,20px));position:absolute;inset:-3%}#boot .street{z-index:0;opacity:0;filter:blur(calc(var(--soft,1)*min(1vw,16px)));background:50%/auto 100% no-repeat;transition:opacity .6s,filter .6s linear;position:absolute;inset:0}#boot .street.there{opacity:1}#boot:after{content:"";z-index:1;background:linear-gradient(90deg,#0a1222c4,#0a122280 34%,#0a122200 62%);position:absolute;inset:0}#boot>:not(.street){z-index:2;position:relative}#boot .name{aspect-ratio:96.5/15.66;filter:drop-shadow(0 1px 6px #0a102099);max-width:100%;height:clamp(46px,8.2vw,150px);display:block;overflow:visible}#boot p{margin:.8em 0 0}#boot .rail{background:#f4ecdc33;width:min(17em,100%);height:2px;margin-bottom:.6em}#boot [data-bar]{background:#ffb765;width:0;height:2px;transition:width .3s linear}#boot [data-status]{color:#f4ecdcb8}#boot.failed [data-status]{color:#f4ecdc}#boot.failed .rail{display:none}#boot [data-detail]{white-space:pre-wrap;max-width:70ch}@media (orientation:portrait){#boot .name{width:100%;height:auto}#boot:after{background:linear-gradient(#0a1222b8,#0a122226 42%,#0a122240 62%,#0a1222cc)}}@media (height<=460px){#boot{--edge:16px;font-size:17px}}#faults{color:#fff;pointer-events:none;font:12px/1.5 ui-monospace,monospace;position:fixed;bottom:8px;left:8px}#faults div{background:#8e1f16;max-width:90vw;margin-top:2px;padding:2px 8px}</style>
+  <script type="module" crossorigin src="./assets/index-BvcFQ2vJ.js"></script>
+</head>
+<body>
+<canvas id="view" tabindex="0"></canvas>
+<div id="ui"></div>
+<div id="boot" style="--look:url(data:image/webp;base64,UklGRkwEAABXRUJQVlA4IEAEAAAwFACdASpgADYAPp1CmUglpCIhLVmdILATiWMAxBwzi1OvnhLYIBIHOJ6c5ZW8uFKrolPzELvfRwJ/OJ9W2O2h2FLfAPILDxZgHXjNEkB6dFnDBy2BFJDmVSJM21fWmSdbBLgr4Y3W1T49HZ8Y50+sY+C7mw+xLL9wiSJa+X+3BKjZXw24US2pLW8k6nMJZewOIA7u/k0mnmzVToDc9FLrM1XCOHPloPm5IAD+8W9meW0UDGF69n6VkLR2Ju1DONsBf9N8Mm3YbTLPChHkDvupLJ0YAstYdobKZ03sibPUW05k9Jgtpe/eRtCqeOdZk+cXhVjNauWX57VcwS8RgSrcTWXlqeVOlFJDoH2or6FDHnDUzvyZwnjZgde0rPe28hV3N+TEyiI18iYpuyN5FftiiQRj53tMbJTjnfK50CKk7qvkRmBqrpim5vy3dcVpjexLVNkMRmEBaPMXClBCYxtn8gBmvzwxQgp1c9G/9mU/BvOwoD5E8SbUmvcCl4bIDsu3UqcAIPNKblVVrBu20CJg8jasKlrwDI0Ej+gUkHzgAqACFeN5wzwlxs7FYzM/3d/CFCV+IWfOxCfpGmUT6rFP27XULasObWh8fIRIX+vlihD/jYVazbuJOPHA5E721t1ptpLpNfgwP2iYsY0DQVPDyx+ASk6DaGYm4mXvGJOTYi6eO15kVLkMku9XB8nZ+eIutbIHwB3JrEijAvm1oRC7YY3omatCOHsdBPG6cpMBrh09DuvHZ931f6ewMM06nNc6zfzzoBP2OzT0F7fFb2zz2yk5Urcbs4WUkXfCfzfLFdTdO0dAzCqp507lNwz/GlAl32J/JueOk3J9ZiHp34ouHxaHXJ7vDXsyR7exxvLnTDLjxmuef5kd2ofNAnIOSJLVe+keCPaRaJhMcLJ4xeloXitjXROg+dPLgvt72tEolQJ4enqbnJFcYQE2OqOuv8gRgoAF/9gMRcL4oBs79YKay/+Cc4Tsd9Evck7fWOVVM4snS0WjcBypCDCKBmvv9d6sGASgOvBOfVCknuDSlQjGB/cjkTC/8wJujy5Ke9A+690bRf5llWjgjNvKCyMkiVLIyyFWJH3zPcSAGuzFSDgStHhGN4IG5KzYDV8enqZ2IGzLG0Mr3f76CNNf5kJRoiUXx5eZOsjSzSWi6qpJEjAsXwl1WjRrtqGhRibY9GXh6HLICxAMc9k9yfXkSCFKhEQcOwEU3sDpmtTjMrtw8a7pjPS9NnYTKkASwF1JJ9klSESh4fZPXWhZz4l2zQcCDc4kpAAXWB6t6l15bag/FT633WV/TC7kK6GOENdub3AUcdIAKj4Qxn+QT6MGeL+LYkhynV5kXh8pY8B59Mq8Ttpo0zE26cK740NkDyzWFOujE8mvJRSNbDVKp+9TiZUxaAMvHwlueGIHwOglMY/1cZVDUByivkYVThEAPvbAF1sAAA==)">
+<div class="street"></div><div><svg class="name" viewBox="-0.83 -0.83 96.5 15.66" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" role="img" aria-label="Blue Hour"><path transform="translate(0.0 0)" d="M4 6.6C6.3 6.6 7.6 5.3 7.6 3.3S6.3 0 4 0H0V14H4.3C6.9 14 8.4 12.5 8.4 10.3S6.9 6.6 4.3 6.6H0"/><path transform="translate(11.3 0)" d="M0 0V14H7"/><path transform="translate(21.2 0)" d="M0 0V9.7C0 12.4 1.6 14 4.2 14S8.4 12.4 8.4 9.7V0"/><path transform="translate(32.7 0)" d="M7 0H0V14H7.2M0 6.6H6"/><path transform="translate(51.3 0)" d="M0 0V14M8.6 0V14M0 6.6H8.6"/><path transform="translate(63.0 0)" d="M4.5 0C7.4 0 9 2 9 4.7v4.6C9 12 7.4 14 4.5 14S0 12 0 9.3V4.7C0 2 1.6 0 4.5 0Z"/><path transform="translate(75.1 0)" d="M0 0V9.7C0 12.4 1.6 14 4.2 14S8.4 12.4 8.4 9.7V0"/><path transform="translate(86.6 0)" d="M0 14V0H4.2C6.7 0 8.1 1.5 8.1 3.8S6.7 7.6 4.2 7.6H0M4.6 7.6 8.5 14"/></svg><p>Night courier, Greene Street, after the rain</p></div><div><div class="rail"><div data-bar></div></div><div data-status role="status">Loading</div><div data-detail></div></div></div>
+<noscript><p>BLUE HOUR needs JavaScript. Please switch it on for this page and reload.</p></noscript>
+<script>
+(function () {
+  var look = new Image();
+  look.onload = function () {
+    var street = document.querySelector('#boot .street');
+    street.style.backgroundImage = 'url(' + look.src + ')';
+    street.classList.add('there');
+  };
+  look.src = new URL(innerHeight > innerWidth ? 'core/street-tall.webp' : 'core/street.webp', document.baseURI).href;
+  function say(text) {
+    var box = document.getElementById('boot');
+    if (box.hidden) return;
+    box.querySelector('[data-status]').textContent = 'The game could not start';
+    box.querySelector('[data-detail]').textContent = text;
+  }
+  if (location.protocol === 'file:') say('A browser may not start the game straight from a file. Put this folder on any web host, or double-click play.cmd in the folder of the project.');
+  if (!('noModule' in document.createElement('script'))) say('This browser is too old. Open the game in a current Chrome, Edge, Firefox or Safari.');
+  addEventListener('error', function (e) {
+    if (e.target && e.target.tagName === 'SCRIPT') say('A part of the game did not arrive: ' + e.target.src + '\nIf the address ends with the name of a folder, it needs a slash at the end.');
+    else if (e.error instanceof SyntaxError) say('This browser is too old. Open the game in a current Chrome, Edge, Firefox or Safari.');
+  }, true);
+})();
+</script>
+</body>
+</html>
